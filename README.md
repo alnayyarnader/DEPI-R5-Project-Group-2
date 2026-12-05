@@ -12,7 +12,7 @@ The graduation project applies DevOps practices to that application through auto
 
 > **Implementation status:** Application code, automated tests, GitHub Actions CI workflows and Dockerfiles are present. Terraform/S3, Ansible, Kubernetes on AWS EC2, and Prometheus/Alertmanager/Grafana are the agreed implementation target; this README does not claim that those resources are already deployed.
 
-![LMS project overview](output/algogambit-infographics/lms-project-poster-final.png)
+![LMS Project Overview](LMS_Project_Infograph.png)
 
 ## 👥 Team Members
 
