@@ -10,7 +10,7 @@ LMS is a multi-role learning platform for students, parents, instructors and adm
 
 The graduation project applies DevOps practices to that application through automated infrastructure provisioning, host configuration, container packaging, Kubernetes deployment and monitoring on AWS.
 
-> **Implementation status:** Application code, automated tests, GitHub Actions CI workflows and Dockerfiles are present. Terraform/S3, Ansible, Kubernetes on AWS EC2, and Prometheus/Alertmanager/Grafana are the agreed implementation target; this README does not claim that those resources are already deployed.
+**Implementation status:** Application code, automated tests, GitHub Actions CI workflows and Dockerfiles are present. Terraform/S3, Ansible, Kubernetes on AWS EC2, and Prometheus/Alertmanager/Grafana are the agreed implementation target.
 
 ![LMS Project Overview](LMS_Project_Infograph.png)
 
