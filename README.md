@@ -233,28 +233,6 @@ Grafana visualises Prometheus data. Alertmanager groups and routes alerts; it is
 | Ansible and Kubernetes deployment | Planned; playbooks and target manifests still need implementation. |
 | Prometheus, Grafana and Alertmanager | Planned; monitoring configuration still needs implementation. |
 
-Existing Compose, Jenkins and provider-specific files reflect earlier deployment work. GitHub Actions and the AWS/Kubernetes architecture above are the selected direction for this project.
-
-<details>
-<summary>Repository structure</summary>
-
-```text
-27-LMS/
-├── README.md
-├── Backend/                     # Express API, models, services, tests and backend CI
-├── FrontEnd/                    # React application, tests, Nginx config and frontend CI
-├── Digram/                      # Existing entity diagram
-├── specs/                       # Deployment specifications and earlier readiness work
-├── output/algogambit-infographics/
-│   └── lms-project-poster-final.png
-├── PROJECT_EXPLANATION.md        # Earlier application architecture analysis
-├── DEPLOYMENT_PLAN.md            # Earlier deployment planning document
-└── SERVER_UPDATE_GUIDE.md        # Existing server operations guidance
-```
-
-The workspace root is not currently a Git repository. The backend and frontend have separate histories, so a coordinated release should identify both source revisions.
-
-</details>
 
 <details>
 <summary>Local development, environment configuration and verification</summary>
